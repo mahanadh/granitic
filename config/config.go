@@ -285,9 +285,9 @@ func (ac *Accessor) configVal(path []string, jsonMap map[string]interface{}) int
 	return ac.configVal(remainPath, result.(map[string]interface{}))
 }
 
-// SetField takes a target Go interface and uses the data a the supplied path to populated the named field on the
-// target. The target must be a pointer to a struct. The field must be a string, bool, int, float63, string[interface{}] map
-// or a slice of one of those types. An eror will be returned if the target field, is missing, not settable or incompatible
+// SetField takes a target Go interface and uses the data at the supplied path to populate the named field on the
+// target. The target must be a pointer to a struct. The field must be a string, bool, int, float64, string[interface{}] map
+// or a slice of one of those types. An error will be returned if the target field is missing, not settable or incompatible
 // with the JSON value at the supplied path.
 func (ac *Accessor) SetField(fieldName string, path string, target interface{}) error {
 

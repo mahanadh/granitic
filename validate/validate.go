@@ -60,7 +60,7 @@ Rules consist of three components: a field name, type and one or more operations
 
 The field name is a field in the WsRequest.Body object that is to be validated.
 
-The type is a shorthand for the the type of the field to be validated (see https://granitic.io/ref/validation )
+The type is a shorthand for the type of the field to be validated (see https://granitic.io/ref/validation )
 
 The operations are either checks that should be performed against the field (length checks, regexs etc), processing
 instructions (break processing if the previous check failed) or manipulations of the data to be validated (trim a string, etc). See

@@ -200,7 +200,7 @@ func (i *initiator) buildContainer(ac *ioc.ProtoComponents, is *config.InitialSe
 	err := fi.Initialise(ca)
 
 	if err != nil {
-		//Possible intialise failed before logging fully configured so flush any remaining messages
+		//Possible initialise failed before logging fully configured so flush any remaining messages
 		frameworkLoggingManager.ForceFlush()
 	}
 

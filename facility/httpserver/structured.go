@@ -23,7 +23,7 @@ type JSONLineBuilder struct {
 	MapBuilder *AccessLogMapBuilder
 }
 
-// BuildLine takes the message and prefixes it according the the rule specified in PrefixFormat or PrefixPreset
+// BuildLine takes the message and prefixes it according to the rule specified in PrefixFormat or PrefixPreset
 func (jlb *JSONLineBuilder) BuildLine(ctx context.Context, req *http.Request, res *httpendpoint.HTTPResponseWriter, rec *time.Time, fin *time.Time) string {
 
 	m := jlb.MapBuilder.BuildLine(ctx, req, res, rec, fin)

@@ -20,11 +20,11 @@ Granitic is designed to defer configuration of your application until applicatio
 will be able to load configuration files from any accessible file path or from a remote URL.
 
 This means that it is possible to build applications where the distributable is just the compiled native binary which 
-means that you do not different separate _development_ and _production_ builds of your application.
+means that you do not need different _development_ and _production_ builds of your application.
 
 ## Configuration layers
 
-Granitic thinks of configuration in terms of layers, where each layer adds to or replaces the the configuration defined
+Granitic thinks of configuration in terms of layers, where each layer adds to or replaces the configuration defined
 in the previous layer, but doesn't have to re-declare every piece of configuration for each layer. This is fully
 explained in the section on [configuration merging](cfg-merging.md), but briefly:
 

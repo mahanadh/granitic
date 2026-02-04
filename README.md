@@ -14,7 +14,7 @@ Granitic is a framework and lightweight application server for building and runn
     HTTP response code mapping.
 * Component based error logging.
 * Query management for data sources.
-* RDMBS integration with an interface designed to promote more readable code.
+* RDBMS integration with an interface designed to promote more readable code.
 * A flexible task scheduler
 
 

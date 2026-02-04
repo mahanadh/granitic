@@ -106,7 +106,7 @@ func NewNoPrefixFormatter() *LogMessageFormatter {
 // A StringFormatter is a component able to take some logging message and associated data and format it as a string ready
 // to be logged to a file or stream
 type StringFormatter interface {
-	// Format takes the message and prefixes it according the the rule specified in PrefixFormat or PrefixPreset
+	// Format takes the message and prefixes it according to the rule specified in PrefixFormat or PrefixPreset
 	Format(ctx context.Context, levelLabel, loggerName, message string) string
 
 	//SetContextFilter provides the formatter with access selected data from a context
@@ -120,10 +120,10 @@ type StringFormatter interface {
 type LogMessageFormatter struct {
 	elements []*prefixElement
 
-	// The pattern to be used as a template when generating prefixes. Mutally exclusive with PrefixPreset
+	// The pattern to be used as a template when generating prefixes. Mutually exclusive with PrefixPreset
 	PrefixFormat string
 
-	// The name of a pre-defined prefix template (e.g. 'framework'). Mutally exclusive with PrefixFormat
+	// The name of a pre-defined prefix template (e.g. 'framework'). Mutually exclusive with PrefixFormat
 	PrefixPreset string
 
 	// Convert timestamps in prefixes to UTC
@@ -143,7 +143,7 @@ func (lmf *LogMessageFormatter) SetInstanceID(i *instance.Identifier) {
 	lmf.instanceID = i
 }
 
-// Format takes the message and prefixes it according the the rule specified in PrefixFormat or PrefixPreset
+// Format takes the message and prefixes it according to the rule specified in PrefixFormat or PrefixPreset
 func (lmf *LogMessageFormatter) Format(ctx context.Context, levelLabel, loggerName, message string) string {
 	var b bytes.Buffer
 	var t time.Time

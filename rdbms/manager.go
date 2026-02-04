@@ -119,7 +119,7 @@ A QID is the ID of query stored in the QueryManager.
 Parameter sources
 
 Parameters to populate template queries can either be supplied via a pair of values (Param), a map[string]interface{} (Params) or a struct whose
-fields are optionally annotated with the `dbparam` tag. If the dbparam tag is not present on a field, the field's name is used a the parameter key.
+fields are optionally annotated with the `dbparam` tag. If the dbparam tag is not present on a field, the field's name is used as the parameter key.
 
 Binding
 

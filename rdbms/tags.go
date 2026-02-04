@@ -17,7 +17,7 @@ const (
 
 /*
 ParamsFromTags takes one or more structs whose fields might have the dbparam tag set. Those fields that do have the
-tag set are added to the the returned map, where the tag value is used as the map key and the field value is used as the map value.
+tag set are added to the returned map, where the tag value is used as the map key and the field value is used as the map value.
 */
 func ParamsFromTags(sources ...interface{}) (map[string]interface{}, error) {
 

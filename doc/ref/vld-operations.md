@@ -34,7 +34,7 @@ of set changes according to the underlying Go data type:
 
 ---
 
-### MEX (Mutally Exclusive)
+### MEX (Mutually Exclusive)
 
 `MEX:field1,field2...fieldN[:ERROR_CODE]`
 

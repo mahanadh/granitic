@@ -16,25 +16,25 @@ The HTTP Server access log can now write to `STDOUT` if you set `HTTPServer.Acce
 
 ### Multiple ContextFilters
 
-Your application can now have as more than one component that implements logging.ContextFilter. If more than
+Your application can now have more than one component that implements logging.ContextFilter. If more than
 one component is found, they will be merged into a [logging.PrioritisedContextFilter](https://godoc.org/github.com/graniticio/granitic/logging#PrioritisedContextFilter)
 
-You can control the how keys present in more than one ContextFilter are resolved to a single value by
+You can control how keys present in more than one ContextFilter are resolved to a single value by
 having your ContextFilters implement [logging.FilterPriority](https://godoc.org/github.com/graniticio/granitic/logging#FilterPriority)
 
 ## Application start up
 
 ### Save merged configuration
 
-Supply the `-m` flag and a path to a file when starting your application will cause Granitic to write it's final, merged
+Supply the `-m` flag and a path to a file when starting your application will cause Granitic to write its final, merged
 view of your application's configuration to that file (as JSON) and then exit.
 
-This is useful when debugging problems introduced my merging configuration files.
+This is useful when debugging problems introduced by merging configuration files.
 
 ### Instance IDs
 
 Setting the `-u` flag when starting your application will cause Granitic to generate a V4 UUID and use that as the ID
-for that instance your application.
+for that instance of your application.
 
 Your application's instance ID is now available as configuration at the path `System.InstanceID`
 

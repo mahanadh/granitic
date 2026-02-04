@@ -124,11 +124,11 @@ Refer to the [config merging](cfg-merging.md) and [remote configuration](adm-rem
 
 #### Startup framework log level -l
 
-Granitic has a comprehensive [logging facility](log-index.md) for controlling the outout of both your application's 
+Granitic has a comprehensive [logging facility](log-index.md) for controlling the output of both your application's 
 logging and Granitic's built-in components. However this facility only starts _after_ your application's configuration 
 files are parsed. 
 
-If you need to debug what is happening inside Granitic before that point, you can use the the -l parameter with one 
+If you need to debug what is happening inside Granitic before that point, you can use the -l parameter with one 
 of `TRACE, DEBUG, WARNING, ERROR, INFO, FATAL` to control framework logging during the 'bootstrap' phase.
 
 #### Defer startup framework logging -d
@@ -145,12 +145,12 @@ Providing the -d flag causes Granitic to hold all logging messages in memory unt
 If you are hosting multiple instances of your Granitic application on a single server/VM, or just want to give a 
 logical name to a particular instance, you can specify the name using the -i flag.
 
-Refer to the [instance indentification](adm-instance.md) documentation for more details.
+Refer to the [instance identification](adm-instance.md) documentation for more details.
 
 
 #### Save merged configuration -m
 
-Supply the `-m` flag and a path to a file when starting your application will cause Granitic to write it's final, merged
+Supply the `-m` flag and a path to a file when starting your application will cause Granitic to write its final, merged
 view of your application's configuration to that file (as JSON) and then exit. E.g.:
 
 ```json

@@ -33,7 +33,7 @@ to that state are performed in a safe manner.
 
 ## Runtime control
 
-The component container be interacted with at runtime via the [built-in runtime control commands](rtc-built-in.md)
+The component container can be interacted with at runtime via the [built-in runtime control commands](rtc-built-in.md)
 
 ---
 **Next**: [Component definition files](ioc-definition-files.md)

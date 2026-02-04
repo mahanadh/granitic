@@ -50,7 +50,7 @@ your handler in your [component definition files](ioc-definition-files.md).
 
 If the request body cannot be parsed into your target object, a [FrameworkError](https://godoc.org/github.com/graniticio/granitic/v2/ws#FrameworkError)
 will be recorded. Framework errors are explained in the web service [error handling documentation](ws-error.md) documentation,
-but the practical effect is the the client will receive an `HTTP 400` response.
+but the practical effect is that the client will receive an `HTTP 400` response.
 
 ## Path binding
 

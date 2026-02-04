@@ -71,7 +71,7 @@ func UnmarshallTarget() interface{} {
 	
  s:= new(MyStruct)
 
- //Perform intialisation
+ //Perform initialisation
  
  return s
 	

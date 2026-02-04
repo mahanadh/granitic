@@ -310,7 +310,7 @@ func (s Components) Swap(i, j int) { s[i], s[j] = s[j], s[i] }
 // ByName allows a slice of components to be sorted by name
 type ByName struct{ Components }
 
-// Less returns true if the the component at index i has a name the lexicographically proceeds that at j
+// Less returns true if the component at index i has a name that lexicographically precedes that at j
 func (s ByName) Less(i, j int) bool { return s.Components[i].Name < s.Components[j].Name }
 
 // ComponentNamer is implemented by components where the component's instance needs to be aware of its own component name.

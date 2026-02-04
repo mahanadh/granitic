@@ -20,7 +20,7 @@ type JSONLogFormatter struct {
 	MapBuilder *MapBuilder
 }
 
-// Format takes the message and prefixes it according the the rule specified in PrefixFormat or PrefixPreset
+// Format takes the message and prefixes it according to the rule specified in PrefixFormat or PrefixPreset
 func (jlf *JSONLogFormatter) Format(ctx context.Context, levelLabel, loggerName, message string) string {
 
 	m := jlf.MapBuilder.Build(ctx, levelLabel, loggerName, message)
