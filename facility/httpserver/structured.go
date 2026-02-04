@@ -7,14 +7,15 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"github.com/graniticio/granitic/v2/httpendpoint"
-	"github.com/graniticio/granitic/v2/instance"
-	"github.com/graniticio/granitic/v2/logging"
-	"github.com/graniticio/granitic/v2/types"
 	"net/http"
 	"strconv"
 	"strings"
 	"time"
+
+	"github.com/graniticio/granitic/v2/httpendpoint"
+	"github.com/graniticio/granitic/v2/instance"
+	"github.com/graniticio/granitic/v2/logging"
+	"github.com/graniticio/granitic/v2/types"
 )
 
 // A JSONLineBuilder is a component able to take a message to be written to a log file and format it as JSON document
@@ -53,7 +54,7 @@ func (jlb *JSONLineBuilder) SetInstanceID(i *instance.Identifier) {
 	}
 }
 
-//SetContextFilter provides the formatter with access selected data from a context
+// SetContextFilter provides the formatter with access selected data from a context
 func (jlb *JSONLineBuilder) SetContextFilter(cf logging.ContextFilter) {
 
 	if jlb.MapBuilder != nil {
@@ -131,7 +132,7 @@ func ValidateJSONFields(fields []*AccessLogJSONField) error {
 
 }
 
-//ConvertFields converts from the config representation of a field list to the internal version
+// ConvertFields converts from the config representation of a field list to the internal version
 func ConvertFields(unparsed [][]string) []*AccessLogJSONField {
 
 	l := len(unparsed)

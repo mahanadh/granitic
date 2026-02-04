@@ -8,10 +8,11 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"github.com/graniticio/granitic/v2/instance"
 	"regexp"
 	"strconv"
 	"time"
+
+	"github.com/graniticio/granitic/v2/instance"
 )
 
 // PresetFormatFramework is the  default prefix format for log lines
@@ -182,7 +183,7 @@ func (lmf *LogMessageFormatter) Format(ctx context.Context, levelLabel, loggerNa
 	return b.String()
 }
 
-//SetContextFilter provides the formatter with access selected data from a context
+// SetContextFilter provides the formatter with access selected data from a context
 func (lmf *LogMessageFormatter) SetContextFilter(cf ContextFilter) {
 	lmf.ContextFilter = cf
 }

@@ -1,14 +1,14 @@
 # Granitic 2.2 Release Notes
 
-Granitic 2.2 adds features and fixes that are backwards-compatible with code based on Granitic 2.0.x 
+Granitic 2.2 adds features and fixes that are backwards-compatible with code based on Granitic 2.0.x
 
 ## Logging
 
 ### JSON structured access and application logging
 
-Application logs and access logs can now configured to output a user-defined JSON structure for each log event. 
-Refer to the reference manual for [application logging](https://granitic.io/ref/logging-format-output) 
-and the [HTTP server facility](https://granitic.io/ref/http-server) for more details. 
+Application logs and access logs can now configured to output a user-defined JSON structure for each log event.
+Refer to the reference manual for [application logging](https://granitic.io/ref/logging-format-output)
+and the [HTTP server facility](https://granitic.io/ref/http-server) for more details.
 
 ### STDOUT access logging
 
@@ -51,10 +51,10 @@ list. Slices may contain any of the types supported as individual parameters - b
 
 ### Slices as parameters in query strings and request paths
 
-[Request path and query binding](https://granitic.io/ref/capture-web-service-data) now supports binding into a slice. 
+[Request path and query binding](https://granitic.io/ref/capture-web-service-data) now supports binding into a slice.
 The parameter value should be expressed as a comma-separated list (e.g. `/some/p,a,t,h` or `/path?a=1,2,3&b=true,false`)
 
-Target slices can be a slice of any Go basic type (except `uintptr`, `complex64` and `complex128`) and any 
+Target slices can be a slice of any Go basic type (except `uintptr`, `complex64` and `complex128`) and any
 [nilable type](https://granitic.io/ref/nilable-types).
 
 ## Bug fixes

@@ -4,14 +4,14 @@ q# Capturing data
 
 ---
 
-Aside from the simplest `GET` and `HEAD` requests, most web service requests include data to be processed and/or stored. 
+Aside from the simplest `GET` and `HEAD` requests, most web service requests include data to be processed and/or stored.
 This data can be included in four parts of the HTTP request:
 
- * The request body
- * The request path (the part of the URL after the domain and before the `?` symbol)
- * Query parameters (the name/value pairs after the `?` symbol)
- * Request headers
- 
+- The request body
+- The request path (the part of the URL after the domain and before the `?` symbol)
+- Query parameters (the name/value pairs after the `?` symbol)
+- Request headers
+
 Granitic provides functionality to automatically capture path, query parameter and body data and parse it into any Go struct
 that you nominate, assuming that you are using an instance of [ws.WsHandler](https://godoc.org/github.com/graniticio/granitic/v2/ws/handler#WsHandler)
 as your handler component.
@@ -28,23 +28,22 @@ explains this in detail.
 Data encoded in the HTTP request's body is parsed by a component implementing [ws.Unmarshaller](https://godoc.org/github.com/graniticio/granitic/v2/ws#Unmarshaller)
 that is injected into the `Unmarshaller` field on your [handler](https://godoc.org/github.com/graniticio/granitic/v2/ws/handler#WsHandler).
 
-If you have enabled the [JSONWs](fac-json-ws.md) or [XMLWs](fac-xml-ws.md) facility, Granitic will automatically inject 
+If you have enabled the [JSONWs](fac-json-ws.md) or [XMLWs](fac-xml-ws.md) facility, Granitic will automatically inject
 an `Unmarshaller` into your handler.
 
 ### Mapping body data to struct fields
 
 How data in the body is mapped to fields in your target struct depends on the implemention of [ws.Unmarshaller](https://godoc.org/github.com/graniticio/granitic/v2/ws#Unmarshaller).
-The built-in `Unmarshaller`s for JSON and XML are documented in the  JSONWs](fac-json-ws.md) and [XMLWs](fac-xml-ws.md) 
+The built-in `Unmarshaller`s for JSON and XML are documented in the JSONWs](fac-json-ws.md) and [XMLWs](fac-xml-ws.md)
 facility documentation.
 
 ### Providing a custom Unmarshaller
 
 A common pattern for web-services is that the majority of endpoints on a service support a single text-based standard for
 request and response bodies (e.g. all JSON). It is also common for a small number of endpoints to use a different standard
-(e.g. receiving binary or HTML form encoded data). For those cases you can write your own component implementing 
+(e.g. receiving binary or HTML form encoded data). For those cases you can write your own component implementing
 [ws.Unmarshaller](https://godoc.org/github.com/graniticio/granitic/v2/ws#Unmarshaller) and explicit inject them into
 your handler in your [component definition files](ioc-definition-files.md).
-
 
 ### Errors during parsing
 
@@ -97,7 +96,7 @@ first field in the list will be populated with the value from the first capture 
 #### Using regular expressions to enforce type safety
 
 In the example above, the handler will _only_ match the client's request if the values provided in the path are integers.
-The client would just receive an `HTTP 404` response if they requested: `/artist/-12/album/true`, for example. It is 
+The client would just receive an `HTTP 404` response if they requested: `/artist/-12/album/true`, for example. It is
 recommended that you adopt this practise.
 
 ## Query parameter binding
@@ -118,12 +117,11 @@ Assuming the same target object from the path binding example, you have two opti
   "HTTPMethod": "GET",
   "PathPattern": "^/artist-album,
   "AutoBindQuery": true
-} 
+}
 ```
 
 With `AutoBindQuery` set to `true`, the values of query parameters will be injected into fields on your target object
 where the field names _exactly_ (case sensitive) match the query parameter name.
-
 
 ### Explicit binding
 
@@ -156,18 +154,17 @@ If a query parameter is not provided, no error will be thrown. This scenario sho
 
 #### Incorrect types
 
-If a query parameter is provided where the value is incompatible with the type of the field on the target object, a 
-[framework error](ws-error.md) will be raised. 
-
+If a query parameter is provided where the value is incompatible with the type of the field on the target object, a
+[framework error](ws-error.md) will be raised.
 
 ## Path and query supported types
 
 Path and query binding supports the same set of types to parse data into. These can be:
 
-  * Any Go basic type (except `uintptr`, `complex64` and `complex128`)
-  * Any of Granitic's [nilable struct types](ws-nilable.md)
-  * A slice of any of the above
-  
+- Any Go basic type (except `uintptr`, `complex64` and `complex128`)
+- Any of Granitic's [nilable struct types](ws-nilable.md)
+- A slice of any of the above
+
 For slices, the query/path parameter value should be a comma delimited list of values.
 
 For numeric types a [framework error](ws-error.md) will be raised if the parameter value is numeric, but doesn't fit
@@ -181,10 +178,10 @@ setting `AllowDirectHTTPAccess` to `true` on your handler.
 
 There are integration points for [IAM](ws-iam.md), [instrumentation](ws-instrumentation.md), [versioning](ws-versions.md)
 and [identification](ws-identity.md) where you will have access to HTTP request headers without having to set
-`AllowDirectHTTPAccess` to `true`. 
-
+`AllowDirectHTTPAccess` to `true`.
 
 ---
+
 **Next**: [Nilable types](ws-nilable.md)
 
 **Prev**: [Endpoints and handlers](ws-handlers.md)

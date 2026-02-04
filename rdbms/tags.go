@@ -6,8 +6,9 @@ package rdbms
 import (
 	"errors"
 	"fmt"
-	"github.com/graniticio/granitic/v2/reflecttools"
 	"reflect"
+
+	"github.com/graniticio/granitic/v2/reflecttools"
 )
 
 const (

@@ -4,27 +4,26 @@ Granitic is a framework and lightweight application server for building and runn
 
 ## Features
 
-* A web service aware HTTP server with support for load-management and Identity Access Management (IAM) integration.
-* A fully-featured Inversion of Control (IoC) container.
-* A flexible and customisable request processing pipeline including:
-    * Full support for JSON and plain XML web services.
-    * Automatic binding of request bodies, query parameters and path parameters.
-    * Declarative, rule driven validation.
-    * A comprehensive error management system including full templating of all system and application error messages and
+- A web service aware HTTP server with support for load-management and Identity Access Management (IAM) integration.
+- A fully-featured Inversion of Control (IoC) container.
+- A flexible and customisable request processing pipeline including:
+  - Full support for JSON and plain XML web services.
+  - Automatic binding of request bodies, query parameters and path parameters.
+  - Declarative, rule driven validation.
+  - A comprehensive error management system including full templating of all system and application error messages and
     HTTP response code mapping.
-* Component based error logging.
-* Query management for data sources.
-* RDBMS integration with an interface designed to promote more readable code.
-* A flexible task scheduler
-
+- Component based error logging.
+- Query management for data sources.
+- RDBMS integration with an interface designed to promote more readable code.
+- A flexible task scheduler
 
 Additionally, Granitic is designed to be 'DevOps friendly' and offers:
 
-* Fully externalised configuration, with support for configuration files stored locally or served over HTTP.
-* Low memory footprint and fast startup times (compared to JVM/CLR equivalents).
-* Runtime control of deployed applications (including suspension/resumption).
-* Runtime control of log levels (e.g. temporarily enable debugging without restarts).
-* Runtime monitoring and control of scheduled activities.
+- Fully externalised configuration, with support for configuration files stored locally or served over HTTP.
+- Low memory footprint and fast startup times (compared to JVM/CLR equivalents).
+- Runtime control of deployed applications (including suspension/resumption).
+- Runtime control of log levels (e.g. temporarily enable debugging without restarts).
+- Runtime monitoring and control of scheduled activities.
 
 ## Getting started
 
@@ -43,13 +42,14 @@ Once you have followed the installation instructions, you can run Granitic's uni
 cd $GRANITIC_HOME
 go test ./...
 ```
+
 ## Contributing
 
-We are always delighted to receive contributions from the community. Please read the 
+We are always delighted to receive contributions from the community. Please read the
 [Contributing](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) guides and
 then have a look at the [open issues](https://github.com/graniticio/granitic/issues)
 
 ## Get in touch
 
- * Twitter: @GraniticIO
- * Email: comms@granitic.io
+- Twitter: @GraniticIO
+- Email: comms@granitic.io

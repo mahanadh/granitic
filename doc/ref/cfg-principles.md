@@ -1,4 +1,5 @@
 # Configuration principles
+
 [Reference](README.md) | [Configuration](cfg-index.md)
 
 ---
@@ -19,7 +20,7 @@ application (error messages, tuning parameters etc).
 Granitic is designed to defer configuration of your application until application startup time. Your application
 will be able to load configuration files from any accessible file path or from a remote URL.
 
-This means that it is possible to build applications where the distributable is just the compiled native binary which 
+This means that it is possible to build applications where the distributable is just the compiled native binary which
 means that you do not need different _development_ and _production_ builds of your application.
 
 ## Configuration layers
@@ -37,8 +38,8 @@ to get the application working in their development environment (e.g. use a loca
 integrations). This layer probably won't be checked into source control.
 
 Once the application is deployed to a named environment (_integration_, _staging_, _production_ etc), a configuration layer
-representing the configuration specific to this environment will be made available to the application via files or URLs. 
-It is likely that the configuration for this environment will have been _generated_ by a build or configuration management 
+representing the configuration specific to this environment will be made available to the application via files or URLs.
+It is likely that the configuration for this environment will have been _generated_ by a build or configuration management
 system.
 
 Finally, if multiple instances of your application are deployed to a single environment, an _instance_ layer may be required.
@@ -46,9 +47,9 @@ This layer differentiates each instance and might simply contain a unique name f
 
 ## Configuration paths
 
-Granitic supports configuration files in JSON or YAML. Both these formats define hierarchies of data that can be 
+Granitic supports configuration files in JSON or YAML. Both these formats define hierarchies of data that can be
 programmatically navigated. The route from the root of a JSON/YAML document to a field containing a value or to a data
-structures like a  map or array is called a _configuration path_
+structures like a map or array is called a _configuration path_
 
 For example:
 
@@ -66,15 +67,13 @@ For example:
 }
 ```
 
-In this file `databases.application.user`, `databases.application` and `databases.monitoring.host` are configuration paths. 
+In this file `databases.application.user`, `databases.application` and `databases.monitoring.host` are configuration paths.
 
 It is these configuration paths that are defined in your [component definition files](ioc-definition-files.md) to instruct
 Granitic how to configure your application at runtime.
 
 ---
+
 **Next**: [Configuration files](cfg-files.md)
 
 **Prev**: [Configuration index](cfg-index.md)
-
-
-

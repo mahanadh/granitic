@@ -13,6 +13,7 @@ This package defines functionality for loading a JSON file (from a filesystem or
 a single view. This is a key concept in Granitic.
 
 Given a folder of configuration files called conf:
+
 	conf/x.json
 	conf/sub/a.json
 	conf/sub/b.json
@@ -88,9 +89,10 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/graniticio/granitic/v2/logging"
 	"reflect"
 	"strings"
+
+	"github.com/graniticio/granitic/v2/logging"
 )
 
 // JSONPathSeparator is the character used to delimit paths to config values.

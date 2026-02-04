@@ -50,7 +50,7 @@ func (jlf *JSONLogFormatter) SetInstanceID(i *instance.Identifier) {
 	}
 }
 
-//SetContextFilter provides the formatter with access selected data from a context
+// SetContextFilter provides the formatter with access selected data from a context
 func (jlf *JSONLogFormatter) SetContextFilter(cf ContextFilter) {
 	jlf.MapBuilder.contextFilter = cf
 }
@@ -85,7 +85,7 @@ const (
 	levelMap  = "LEVEL_MAP"
 )
 
-//ConvertFields converts from the config representation of a field list to the internal version
+// ConvertFields converts from the config representation of a field list to the internal version
 func ConvertFields(unparsed [][]string) []*JSONField {
 
 	l := len(unparsed)
